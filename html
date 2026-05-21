@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Arxivi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <div class="logo">
+        <div class="logo-badge">MQ</div>
+        <div>
+            <div class="logo-name">Milli Qəhrəmanlar</div>
+            <div class="logo-sub">Azərbaycan Respublikası</div>
+        </div>
+    </div>
+    <div class="nav-links">
+        <a href="#">Ana Səhifə</a>
+        <a href="#">Arxiv</a>
+        <a href="#" class="active">Media</a>
+        <a href="#">Haqqımızda</a>
+    </div>
+</nav>
+
+<!-- Hero -->
+<div class="hero">
+    <div class="stripes">
+        <div class="s1"></div>
+        <div class="s2"></div>
+        <div class="s3"></div>
+    </div>
+    <h1>Media Arxivi</h1>
+    <p>Vətən müharibələri və qəhrəmanlarımızla bağlı videoçarxlar, sənədli filmlər və nadir fotolar</p>
+</div>
+
+<!-- Filterlər -->
+<div class="filters">
+    <button class="filter-btn active" onclick="filter('all', this)">Hamısı</button>
+    <button class="filter-btn" onclick="filter('video', this)">Videoçarxlar</button>
+    <button class="filter-btn" onclick="filter('film', this)">Sənədli Filmlər</button>
+    <button class="filter-btn" onclick="filter('photo', this)">Foto Qalereya</button>
+</div>
+
+<!-- Kartlar -->
+<div class="grid">
+
+    <div class="card" data-type="film">
+        <div class="card-img">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <rect x="2" y="2" width="20" height="20" rx="3"/>
+                <line x1="7" y1="2" x2="7" y2="22"/>
+                <line x1="17" y1="2" x2="17" y2="22"/>
+                <line x1="2" y1="12" x2="22" y2="12"/>
+            </svg>
+        </div>
+        <div class="card-body">
+            <div class="card-meta">
+                <span class="year">1992–1994</span>
+                <div class="dot"></div>
+                <span class="type">Sənədli Film</span>
+            </div>
+            <div class="card-title">Birinci Qarabağ Müharibəsi</div>
+            <p class="card-desc">1992–1994-cü illərdə baş vermiş döyüşlərin arxiv görüntüləri</p>
+        </div>
+    </div>
+
+    <div class="card" data-type="video">
+        <div class="card-img">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10"/>
+                <polygon points="10 8 16 12 10 16" fill="currentColor"/>
+            </svg>
+        </div>
+        <div class="card-body">
+            <div class="card-meta">
+                <span class="year">2016</span>
+                <div class="dot"></div>
+                <span class="type">Video</span>
+            </div>
+            <div class="card-title">Aprel Döyüşləri 2016</div>
+            <p class="card-desc">2016-cı il aprel döyüşlərinin videoçarxı</p>
+        </div>
+    </div>
+
+    <div class="card" data-type="photo">
+        <div class="card-img">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <rect x="3" y="3" width="18" height="18" rx="3"/>
+                <circle cx="8.5" cy="8.5" r="1.5"/>
+                <polyline points="21 15 16 10 5 21"/>
+            </svg>
+        </div>
+        <div class="card-body">
+            <div class="card-meta">
+                <span class="year">2020</span>
+                <div class="dot"></div>
+                <span class="type">Foto</span>
+            </div>
+            <div class="card-title">Zəfər Paradı</div>
+            <p class="card-desc">Bakı şəhərində keçirilmiş Zəfər Paradının foto arxivi</p>
+        </div>
+    </div>
+
+    <div class="card" data-type="video">
+        <div class="card-img">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10"/>
+                <polygon points="10 8 16 12 10 16" fill="currentColor"/>
+            </svg>
+        </div>
+        <div class="card-body">
+            <div class="card-meta">
+                <span class="year">2020</span>
+                <div class="dot"></div>
+                <span class="type">Video</span>
+            </div>
+            <div class="card-title">İkinci Qarabağ Müharibəsi</div>
+            <p class="card-desc">44 günlük müharibənin bütün döyüş görüntüləri</p>
+        </div>
+    </div>
+
+    <div class="card" data-type="film">
+        <div class="card-img">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <rect x="2" y="2" width="20" height="20" rx="3"/>
+                <line x1="7" y1="2" x2="7" y2="22"/>
+                <line x1="17" y1="2" x2="17" y2="22"/>
+                <line x1="2" y1="12" x2="22" y2="12"/>
+            </svg>
+        </div>
+        <div class="card-body">
+            <div class="card-meta">
+                <span class="year">2021</span>
+                <div class="dot"></div>
+                <span class="type">Sənədli Film</span>
+            </div>
+            <div class="card-title">Şuşanın Azad Edilməsi</div>
+            <p class="card-desc">Şuşanın azad edilməsinə həsr olunmuş sənədli film</p>
+        </div>
+    </div>
+
+    <div class="card" data-type="photo">
+        <div class="card-img">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <rect x="3" y="3" width="18" height="18" rx="3"/>
+                <circle cx="8.5" cy="8.5" r="1.5"/>
+                <polyline points="21 15 16 10 5 21"/>
+            </svg>
+        </div>
+        <div class="card-body">
+            <div class="card-meta">
+                <span class="year">2023</span>
+                <div class="dot"></div>
+                <span class="type">Foto</span>
+            </div>
+            <div class="card-title">Xatirə Mərasimləri</div>
+            <p class="card-desc">Şəhidlərə həsr olunmuş mərasimlərin foto arxivi</p>
+        </div>
+    </div>
+
+</div>
+
+<script>
+    function filter(type, btn) {
+        document.querySelectorAll('.filter-btn').forEach(function(b) {
+            b.classList.remove('active');
+        });
+        btn.classList.add('active');
+
+        document.querySelectorAll('.card').forEach(function(card) {
+            if (type === 'all' || card.dataset.type === type) {
+                card.style.display = '';
+            } else {
+                card.style.display = 'none';
+            }
+        });
+    }
+</script>
+
+</body>
+</html>
